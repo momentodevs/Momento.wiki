@@ -4,3 +4,11 @@ Welcome to the [Momento](https://github.com/timmy-time/Momento) wiki! Use the re
 * [Cogs](Cogs)
 * [Data](Data)
 * [Dashboard](Dashboard)
+
+## Roadmap
+* [Project]
+* [Features]
+* [Suggestions
+
+## Changelog
+* [Latest release](Changelog#Latest-Release)
