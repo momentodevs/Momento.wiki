@@ -6,9 +6,9 @@ Welcome to the [Momento](https://github.com/timmy-time/Momento) wiki! Use the re
 * [Dashboard](Dashboard)
 
 ## Roadmap
-* [Project]
-* [Features]
-* [Suggestions
+* [Project](https://github.com/timmy-time/Momento/projects)
+* [Features](Roadmap#Features)
+* [Suggestions](Roadmap#Suggestions)
 
 ## Changelog
 * [Latest release](Changelog#Latest-Release)
