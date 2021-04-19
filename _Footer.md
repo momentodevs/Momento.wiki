@@ -1,0 +1,1 @@
+This wiki is maintained by [timothypidashev](https://github.com/timothypidashev) If you have any questions, or would like to request an addition or edit to the wiki, please contact him.
