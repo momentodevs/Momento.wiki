@@ -1,1 +1,6 @@
 * [Home](https://github.com/timmy-time/Momento/wiki)
+* [Cogs](https://github.com/timmy-time/Momento/wiki/Cogs)
+* [Data](https://github.com/timmy-time/Momento/wiki/Data)
+* [Dashboard](https://github.com/timmy-time/Momento/wiki/Dashboard)
+* [Roadmap](https://github.com/timmy-time/Momento/wiki/Roadmap)
+* [Changelog](https://github.com/timmy-time/Momento/wiki/Changelog)
